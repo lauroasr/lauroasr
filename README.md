@@ -1,7 +1,5 @@
 # Hi, I'm Lauro
 
-A programmer looking to make the world better with good software.
-
 ## Gambit: 3D chess in the browser
 
 **[▶ Play it now](https://lauroasr.github.io/gambit/)** · [Read the code](https://github.com/lauroasr/gambit)
